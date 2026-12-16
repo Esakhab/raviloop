@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free BMI Calculator Online - Body Mass Index Calculator | RAVILOOP</title>
+<meta name="description" content="Calculate your Body Mass Index (BMI) free online with RAVILOOP. Enter height in cm or feet/inches and weight in kg or pounds to see your BMI, category and healthy weight range.">
+<meta name="keywords" content="bmi calculator, body mass index calculator, calculate bmi, bmi chart, healthy weight calculator, bmi kg cm">
+<meta name="author" content="RAVILOOP">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://esakhab.github.io/raviloop/bmi-calculator.html">
+<link rel="icon" type="image/svg+xml" href="https://esakhab.github.io/raviloop/favicon.svg">
+<meta property="og:title" content="Free BMI Calculator Online - Body Mass Index Calculator | RAVILOOP">
+<meta property="og:description" content="Calculate your Body Mass Index (BMI) free online with RAVILOOP. Enter height in cm or feet/inches and weight in kg or pounds to see your BMI, category and healthy weight range.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://esakhab.github.io/raviloop/bmi-calculator.html">
+<meta property="og:site_name" content="RAVILOOP">
+<meta property="og:image" content="https://esakhab.github.io/raviloop/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free BMI Calculator Online - Body Mass Index Calculator | RAVILOOP">
+<meta name="twitter:description" content="Calculate your Body Mass Index (BMI) free online with RAVILOOP. Enter height in cm or feet/inches and weight in kg or pounds to see your BMI, category and healthy weight range.">
+<meta name="theme-color" content="#080d1b">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DXG33MPZF6"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DXG33MPZF6');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "RAVILOOP BMI Calculator",
+  "url": "https://esakhab.github.io/raviloop/bmi-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "description": "Calculate your Body Mass Index (BMI) free online with RAVILOOP. Enter height in cm or feet/inches and weight in kg or pounds to see your BMI, category and healthy weight range.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is BMI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BMI (Body Mass Index) is your weight in kilograms divided by your height in metres squared. It is a simple screening number used to group weight into underweight, healthy, overweight and obese categories."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is BMI medical advice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. BMI is general information only and does not measure body fat or overall health. Please talk to a doctor for personal medical advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the BMI Calculator free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is completely free, needs no sign-up, and your height and weight stay on your device."
+      }
+    }
+  ]
+}
+</script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #080d1b; color: #f1f5f9; line-height: 1.6; }
+header { background: #111a30; padding: 20px; text-align: center; border-bottom: 1px solid #263957; }
+header a { color: #42a5ff; text-decoration: none; font-size: 25px; font-weight: bold; letter-spacing: 2px; }
+.container { max-width: 900px; margin: auto; padding: 25px 18px 50px; }
+.hero { text-align: center; margin: 20px 0 30px; }
+.hero h1 { font-size: clamp(27px, 5vw, 38px); margin-bottom: 10px; }
+.hero p { color: #b8c5d9; max-width: 680px; margin: auto; }
+.card, .content-box { background: #111b30; border: 1px solid #263957; border-radius: 14px; padding: 22px; margin-bottom: 20px; }
+label { display: block; margin: 14px 0 8px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 13px; border-radius: 10px; border: 1px solid #304263; background: #0b1426; color: #fff; font-size: 15px; outline: none; font-family: inherit; }
+input:focus, select:focus, textarea:focus { border-color: #42a5ff; }
+textarea { min-height: 170px; resize: vertical; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .row, .row3 { grid-template-columns: 1fr; } }
+button { margin-top: 18px; margin-right: 8px; padding: 12px 22px; border: 0; border-radius: 10px; background: #42a5ff; color: #fff; font-weight: bold; font-size: 15px; cursor: pointer; }
+button.secondary { background: #263957; }
+button:hover { filter: brightness(1.12); }
+.result { display: none; margin-top: 20px; padding: 18px; border-radius: 12px; background: #0b2a4a; border: 1px solid #42a5ff; }
+.result.show { display: block; }
+.result .big { font-size: 26px; font-weight: bold; color: #7cc4ff; }
+.result p { color: #d7e6f7; margin-top: 6px; }
+.error { color: #ff9a9a; }
+.content-box h2 { color: #55b8ff; margin-bottom: 10px; font-size: 22px; }
+.content-box p, .content-box li { color: #c3d2e6; }
+.content-box ul { padding-left: 20px; }
+.content-box a { color: #55b8ff; }
+.related a { display: inline-block; margin: 4px 6px 4px 0; padding: 8px 14px; border: 1px solid #304263; border-radius: 999px; text-decoration: none; }
+footer { text-align: center; padding: 30px 15px; border-top: 1px solid #263957; color: #aebbd0; font-size: 13px; }
+footer a { color: #42a5ff; text-decoration: none; margin: 0 7px; }
+.swatch { height: 110px; border-radius: 12px; border: 1px solid #304263; margin-top: 16px; }
+.shades { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 8px; margin-top: 12px; }
+.shades div { height: 52px; border-radius: 8px; cursor: pointer; border: 1px solid #304263; }
+code { color: #7cc4ff; }
+</style>
+</head>
+<body>
+<header><a href="index.html">RAVILOOP</a></header>
+<main class="container">
+ <section class="hero">
+  <h1>⚖️ BMI Calculator</h1>
+  <p>Enter your height and weight to calculate your Body Mass Index (BMI), see your category and your healthy weight range.</p>
+ </section>
+ 
+ <div class="card">
+  <div class="row">
+   <div><label for="heightUnit">Height unit</label>
+    <select id="heightUnit"><option value="cm">Centimetres (cm)</option><option value="ftin">Feet &amp; inches</option></select></div>
+   <div><label for="weightUnit">Weight unit</label>
+    <select id="weightUnit"><option value="kg">Kilograms (kg)</option><option value="lb">Pounds (lb)</option></select></div>
+  </div>
+  <div class="row" id="cmRow">
+   <div><label for="heightCm">Height (cm)</label><input type="number" id="heightCm" step="any" min="0" placeholder="e.g. 170"></div>
+   <div><label for="weight">Weight</label><input type="number" id="weight" step="any" min="0" placeholder="e.g. 70"></div>
+  </div>
+  <div class="row3" id="ftRow" style="display:none;">
+   <div><label for="heightFt">Height (feet)</label><input type="number" id="heightFt" step="any" min="0" placeholder="e.g. 5"></div>
+   <div><label for="heightIn">Height (inches)</label><input type="number" id="heightIn" step="any" min="0" placeholder="e.g. 7"></div>
+   <div><label for="weight2">Weight</label><input type="number" id="weight2" step="any" min="0" placeholder="e.g. 154"></div>
+  </div>
+  <button id="calcBtn" type="button">Calculate BMI</button>
+  <div class="result" id="result" role="status" aria-live="polite"></div>
+  <p style="margin-top:14px;color:#b8c5d9;font-size:14px;">Note: BMI is a general guide only and is not medical advice. It does not measure body fat directly and may not suit athletes, children or pregnant women. Talk to a doctor for personal health advice.</p>
+ </div>
+ 
+ <section class="content-box">
+  <h2>How to Use the BMI Calculator</h2>
+  <ul><li>Choose your height unit (cm or feet &amp; inches) and weight unit (kg or lb).</li><li>Enter your height and weight.</li><li>Press Calculate BMI to see your BMI, category and healthy weight range.</li></ul>
+  <p style="margin-top:12px;">This tool is free, needs no account, and runs in your browser, so your information stays on your device.</p>
+ </section>
+ <section class="content-box">
+  <h2>Frequently Asked Questions</h2>
+  <p><strong>What is BMI?</strong><br>BMI (Body Mass Index) is your weight in kilograms divided by your height in metres squared. It is a simple screening number used to group weight into underweight, healthy, overweight and obese categories.</p><p><strong>Is BMI medical advice?</strong><br>No. BMI is general information only and does not measure body fat or overall health. Please talk to a doctor for personal medical advice.</p><p><strong>Is the BMI Calculator free?</strong><br>Yes. It is completely free, needs no sign-up, and your height and weight stay on your device.</p>
+ </section>
+ <section class="content-box related">
+  <h2>More Free Tools</h2>
+  <a href="age-calculator.html">Age Calculator</a><a href="unit-converter.html">Unit Converter</a><a href="percentage-calculator.html">Percentage Calculator</a>
+  <a href="index.html">All RAVILOOP Tools</a>
+ </section>
+</main>
+<footer>
+ <p>© 2026 RAVILOOP. All rights reserved.</p>
+ <p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms</a></p>
+</footer>
+<script>
+ const hu=document.getElementById('heightUnit'),wu=document.getElementById('weightUnit'),res=document.getElementById('result');
+ hu.addEventListener('change',function(){
+   document.getElementById('cmRow').style.display=hu.value==='cm'?'grid':'none';
+   document.getElementById('ftRow').style.display=hu.value==='ftin'?'grid':'none';
+ });
+ document.getElementById('calcBtn').addEventListener('click',function(){
+   let heightM, weightKg;
+   if(hu.value==='cm'){
+     const cm=parseFloat(document.getElementById('heightCm').value);
+     const w=parseFloat(document.getElementById('weight').value);
+     heightM=cm/100; weightKg=wu.value==='kg'?w:w*0.45359237;
+   } else {
+     const ft=parseFloat(document.getElementById('heightFt').value)||0;
+     const inch=parseFloat(document.getElementById('heightIn').value)||0;
+     const w=parseFloat(document.getElementById('weight2').value);
+     heightM=(ft*12+inch)*0.0254; weightKg=wu.value==='kg'?w:w*0.45359237;
+   }
+   res.className='result show';
+   if(!heightM||heightM<=0||!weightKg||weightKg<=0){res.innerHTML='<p class="error">Please enter a valid height and weight.</p>';return;}
+   const bmi=weightKg/(heightM*heightM);
+   let cat;
+   if(bmi<18.5)cat='Underweight';
+   else if(bmi<25)cat='Healthy weight';
+   else if(bmi<30)cat='Overweight';
+   else cat='Obese';
+   const lo=18.5*heightM*heightM, hi=24.9*heightM*heightM;
+   const conv=function(kg){return wu.value==='kg'?kg.toFixed(1)+' kg':(kg/0.45359237).toFixed(1)+' lb';};
+   res.innerHTML='<div class="big">Your BMI is '+bmi.toFixed(1)+' — '+cat+'</div>'
+     +'<p>Healthy weight range for your height: <strong>'+conv(lo)+' to '+conv(hi)+'</strong> (BMI 18.5 to 24.9).</p>'
+     +'<p>Categories: under 18.5 underweight, 18.5–24.9 healthy, 25–29.9 overweight, 30 or more obese.</p>';
+ });
+ </script>
+</body>
+</html>
