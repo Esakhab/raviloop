@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Compound Interest Calculator Online | RAVILOOP</title>
+<meta name="description" content="Calculate compound interest free online with RAVILOOP. Enter principal, annual interest rate, years, compounding frequency and optional monthly deposit to see final amount and interest earned.">
+<meta name="keywords" content="compound interest calculator, investment calculator, savings calculator, interest calculator, compound growth calculator">
+<meta name="author" content="RAVILOOP">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://esakhab.github.io/raviloop/compound-interest-calculator.html">
+<link rel="icon" type="image/svg+xml" href="https://esakhab.github.io/raviloop/favicon.svg">
+<meta property="og:title" content="Free Compound Interest Calculator Online | RAVILOOP">
+<meta property="og:description" content="Calculate compound interest free online with RAVILOOP. Enter principal, annual interest rate, years, compounding frequency and optional monthly deposit to see final amount and interest earned.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://esakhab.github.io/raviloop/compound-interest-calculator.html">
+<meta property="og:site_name" content="RAVILOOP">
+<meta property="og:image" content="https://esakhab.github.io/raviloop/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Compound Interest Calculator Online | RAVILOOP">
+<meta name="twitter:description" content="Calculate compound interest free online with RAVILOOP. Enter principal, annual interest rate, years, compounding frequency and optional monthly deposit to see final amount and interest earned.">
+<meta name="theme-color" content="#080d1b">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DXG33MPZF6"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DXG33MPZF6');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "RAVILOOP Compound Interest Calculator",
+  "url": "https://esakhab.github.io/raviloop/compound-interest-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "description": "Calculate compound interest free online with RAVILOOP. Enter principal, annual interest rate, years, compounding frequency and optional monthly deposit to see final amount and interest earned.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is compound interest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compound interest is interest earned on both your original money and the interest already added. Over time this makes savings grow faster than simple interest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does compounding frequency matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The more often interest compounds (monthly or daily instead of yearly), the slightly faster your money grows at the same annual rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Compound Interest Calculator free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is free, needs no sign-up, and works in any currency. It is an estimate, not financial advice."
+      }
+    }
+  ]
+}
+</script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #080d1b; color: #f1f5f9; line-height: 1.6; }
+header { background: #111a30; padding: 20px; text-align: center; border-bottom: 1px solid #263957; }
+header a { color: #42a5ff; text-decoration: none; font-size: 25px; font-weight: bold; letter-spacing: 2px; }
+.container { max-width: 900px; margin: auto; padding: 25px 18px 50px; }
+.hero { text-align: center; margin: 20px 0 30px; }
+.hero h1 { font-size: clamp(27px, 5vw, 38px); margin-bottom: 10px; }
+.hero p { color: #b8c5d9; max-width: 680px; margin: auto; }
+.card, .content-box { background: #111b30; border: 1px solid #263957; border-radius: 14px; padding: 22px; margin-bottom: 20px; }
+label { display: block; margin: 14px 0 8px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 13px; border-radius: 10px; border: 1px solid #304263; background: #0b1426; color: #fff; font-size: 15px; outline: none; font-family: inherit; }
+input:focus, select:focus, textarea:focus { border-color: #42a5ff; }
+textarea { min-height: 170px; resize: vertical; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .row, .row3 { grid-template-columns: 1fr; } }
+button { margin-top: 18px; margin-right: 8px; padding: 12px 22px; border: 0; border-radius: 10px; background: #42a5ff; color: #fff; font-weight: bold; font-size: 15px; cursor: pointer; }
+button.secondary { background: #263957; }
+button:hover { filter: brightness(1.12); }
+.result { display: none; margin-top: 20px; padding: 18px; border-radius: 12px; background: #0b2a4a; border: 1px solid #42a5ff; }
+.result.show { display: block; }
+.result .big { font-size: 26px; font-weight: bold; color: #7cc4ff; }
+.result p { color: #d7e6f7; margin-top: 6px; }
+.error { color: #ff9a9a; }
+.content-box h2 { color: #55b8ff; margin-bottom: 10px; font-size: 22px; }
+.content-box p, .content-box li { color: #c3d2e6; }
+.content-box ul { padding-left: 20px; }
+.content-box a { color: #55b8ff; }
+.related a { display: inline-block; margin: 4px 6px 4px 0; padding: 8px 14px; border: 1px solid #304263; border-radius: 999px; text-decoration: none; }
+footer { text-align: center; padding: 30px 15px; border-top: 1px solid #263957; color: #aebbd0; font-size: 13px; }
+footer a { color: #42a5ff; text-decoration: none; margin: 0 7px; }
+.swatch { height: 110px; border-radius: 12px; border: 1px solid #304263; margin-top: 16px; }
+.shades { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 8px; margin-top: 12px; }
+.shades div { height: 52px; border-radius: 8px; cursor: pointer; border: 1px solid #304263; }
+code { color: #7cc4ff; }
+</style>
+</head>
+<body>
+<header><a href="index.html">RAVILOOP</a></header>
+<main class="container">
+ <section class="hero">
+  <h1>📈 Compound Interest Calculator</h1>
+  <p>Enter your starting amount, interest rate and years to see how compound interest grows your money, with an optional monthly deposit.</p>
+ </section>
+ 
+ <div class="card">
+  <div class="row">
+   <div><label for="principal">Starting amount (principal)</label><input type="number" id="principal" step="any" min="0" placeholder="e.g. 10000"></div>
+   <div><label for="rate">Annual interest rate (%)</label><input type="number" id="rate" step="any" min="0" placeholder="e.g. 8"></div>
+  </div>
+  <div class="row3">
+   <div><label for="years">Years</label><input type="number" id="years" step="any" min="0" placeholder="e.g. 10"></div>
+   <div><label for="freq">Compounding</label>
+    <select id="freq"><option value="1">Yearly</option><option value="2">Half-yearly</option><option value="4">Quarterly</option><option value="12" selected>Monthly</option><option value="365">Daily</option></select></div>
+   <div><label for="deposit">Monthly deposit (optional)</label><input type="number" id="deposit" step="any" min="0" value="0"></div>
+  </div>
+  <button id="calcBtn" type="button">Calculate Growth</button>
+  <div class="result" id="result" role="status" aria-live="polite"></div>
+ </div>
+ 
+ <section class="content-box">
+  <h2>How to Use the Compound Interest Calculator</h2>
+  <ul><li>Enter your starting amount and annual interest rate.</li><li>Enter the number of years and how often interest compounds.</li><li>Add an optional monthly deposit, then press Calculate Growth.</li></ul>
+  <p style="margin-top:12px;">This tool is free, needs no account, and runs in your browser, so your information stays on your device.</p>
+ </section>
+ <section class="content-box">
+  <h2>Frequently Asked Questions</h2>
+  <p><strong>What is compound interest?</strong><br>Compound interest is interest earned on both your original money and the interest already added. Over time this makes savings grow faster than simple interest.</p><p><strong>Does compounding frequency matter?</strong><br>Yes. The more often interest compounds (monthly or daily instead of yearly), the slightly faster your money grows at the same annual rate.</p><p><strong>Is the Compound Interest Calculator free?</strong><br>Yes. It is free, needs no sign-up, and works in any currency. It is an estimate, not financial advice.</p>
+ </section>
+ <section class="content-box related">
+  <h2>More Free Tools</h2>
+  <a href="emi-calculator.html">EMI Calculator</a><a href="percentage-calculator.html">Percentage Calculator</a><a href="gst-vat-calculator.html">GST / VAT Calculator</a>
+  <a href="index.html">All RAVILOOP Tools</a>
+ </section>
+</main>
+<footer>
+ <p>© 2026 RAVILOOP. All rights reserved.</p>
+ <p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms</a></p>
+</footer>
+<script>
+ const res=document.getElementById('result');
+ function money(n){return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+ document.getElementById('calcBtn').addEventListener('click',function(){
+   const p=parseFloat(document.getElementById('principal').value);
+   const annual=parseFloat(document.getElementById('rate').value);
+   const years=parseFloat(document.getElementById('years').value);
+   const n=parseInt(document.getElementById('freq').value,10);
+   const deposit=parseFloat(document.getElementById('deposit').value)||0;
+   res.className='result show';
+   if(isNaN(p)||p<0||isNaN(annual)||annual<0||!years||years<=0||deposit<0||(p===0&&deposit===0)){res.innerHTML='<p class="error">Please enter a valid starting amount, interest rate and years.</p>';return;}
+   const months=Math.round(years*12);
+   const monthlyRate=Math.pow(1+annual/100/n,n/12)-1;
+   let balance=p;
+   for(let i=0;i<months;i++){balance=balance*(1+monthlyRate)+deposit;}
+   const contributed=p+deposit*months, interest=balance-contributed;
+   res.innerHTML='<div class="big">Final amount: '+money(balance)+'</div>'
+     +'<p>You put in: <strong>'+money(contributed)+'</strong> ('+money(p)+' starting + '+money(deposit)+' x '+months+' months)</p>'
+     +'<p>Interest earned: <strong>'+money(interest)+'</strong></p>';
+ });
+ </script>
+</body>
+</html>

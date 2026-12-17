@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Stopwatch &amp; Timer Online - With Laps and Alarm | RAVILOOP</title>
+<meta name="description" content="Use a free online stopwatch with laps and a countdown timer with alarm on RAVILOOP. Start, pause, reset and record lap times right in your browser.">
+<meta name="keywords" content="stopwatch online, timer online, countdown timer, stopwatch with laps, online clock timer, kitchen timer">
+<meta name="author" content="RAVILOOP">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://esakhab.github.io/raviloop/stopwatch-timer.html">
+<link rel="icon" type="image/svg+xml" href="https://esakhab.github.io/raviloop/favicon.svg">
+<meta property="og:title" content="Free Stopwatch &amp; Timer Online - With Laps and Alarm | RAVILOOP">
+<meta property="og:description" content="Use a free online stopwatch with laps and a countdown timer with alarm on RAVILOOP. Start, pause, reset and record lap times right in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://esakhab.github.io/raviloop/stopwatch-timer.html">
+<meta property="og:site_name" content="RAVILOOP">
+<meta property="og:image" content="https://esakhab.github.io/raviloop/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Stopwatch &amp; Timer Online - With Laps and Alarm | RAVILOOP">
+<meta name="twitter:description" content="Use a free online stopwatch with laps and a countdown timer with alarm on RAVILOOP. Start, pause, reset and record lap times right in your browser.">
+<meta name="theme-color" content="#080d1b">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DXG33MPZF6"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DXG33MPZF6');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "RAVILOOP Stopwatch & Timer",
+  "url": "https://esakhab.github.io/raviloop/stopwatch-timer.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "description": "Use a free online stopwatch with laps and a countdown timer with alarm on RAVILOOP. Start, pause, reset and record lap times right in your browser.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I record lap times?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. While the stopwatch is running, press Lap to save each split time with the total time. Laps are listed newest first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the timer make a sound?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. When the countdown finishes it beeps three times, turns red, and vibrates on phones that support vibration. Keep the tab open for the alarm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Stopwatch & Timer free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is completely free and needs no sign-up or download."
+      }
+    }
+  ]
+}
+</script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #080d1b; color: #f1f5f9; line-height: 1.6; }
+header { background: #111a30; padding: 20px; text-align: center; border-bottom: 1px solid #263957; }
+header a { color: #42a5ff; text-decoration: none; font-size: 25px; font-weight: bold; letter-spacing: 2px; }
+.container { max-width: 900px; margin: auto; padding: 25px 18px 50px; }
+.hero { text-align: center; margin: 20px 0 30px; }
+.hero h1 { font-size: clamp(27px, 5vw, 38px); margin-bottom: 10px; }
+.hero p { color: #b8c5d9; max-width: 680px; margin: auto; }
+.card, .content-box { background: #111b30; border: 1px solid #263957; border-radius: 14px; padding: 22px; margin-bottom: 20px; }
+label { display: block; margin: 14px 0 8px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 13px; border-radius: 10px; border: 1px solid #304263; background: #0b1426; color: #fff; font-size: 15px; outline: none; font-family: inherit; }
+input:focus, select:focus, textarea:focus { border-color: #42a5ff; }
+textarea { min-height: 170px; resize: vertical; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .row, .row3 { grid-template-columns: 1fr; } }
+button { margin-top: 18px; margin-right: 8px; padding: 12px 22px; border: 0; border-radius: 10px; background: #42a5ff; color: #fff; font-weight: bold; font-size: 15px; cursor: pointer; }
+button.secondary { background: #263957; }
+button:hover { filter: brightness(1.12); }
+.result { display: none; margin-top: 20px; padding: 18px; border-radius: 12px; background: #0b2a4a; border: 1px solid #42a5ff; }
+.result.show { display: block; }
+.result .big { font-size: 26px; font-weight: bold; color: #7cc4ff; }
+.result p { color: #d7e6f7; margin-top: 6px; }
+.error { color: #ff9a9a; }
+.content-box h2 { color: #55b8ff; margin-bottom: 10px; font-size: 22px; }
+.content-box p, .content-box li { color: #c3d2e6; }
+.content-box ul { padding-left: 20px; }
+.content-box a { color: #55b8ff; }
+.related a { display: inline-block; margin: 4px 6px 4px 0; padding: 8px 14px; border: 1px solid #304263; border-radius: 999px; text-decoration: none; }
+footer { text-align: center; padding: 30px 15px; border-top: 1px solid #263957; color: #aebbd0; font-size: 13px; }
+footer a { color: #42a5ff; text-decoration: none; margin: 0 7px; }
+.swatch { height: 110px; border-radius: 12px; border: 1px solid #304263; margin-top: 16px; }
+.shades { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 8px; margin-top: 12px; }
+.shades div { height: 52px; border-radius: 8px; cursor: pointer; border: 1px solid #304263; }
+code { color: #7cc4ff; }
+</style>
+</head>
+<body>
+<header><a href="index.html">RAVILOOP</a></header>
+<main class="container">
+ <section class="hero">
+  <h1>⏱️ Stopwatch & Timer</h1>
+  <p>Use the stopwatch with lap times, or set a countdown timer that beeps and flashes when time is up.</p>
+ </section>
+ 
+ <div class="card">
+  <h2 style="color:#55b8ff;margin-bottom:8px;">Stopwatch</h2>
+  <div id="swDisplay" style="font-size:44px;font-weight:bold;text-align:center;color:#7cc4ff;font-variant-numeric:tabular-nums;">00:00.00</div>
+  <div style="text-align:center;">
+   <button id="swStart" type="button">Start</button>
+   <button id="swLap" type="button" class="secondary">Lap</button>
+   <button id="swReset" type="button" class="secondary">Reset</button>
+  </div>
+  <div id="laps" style="margin-top:14px;color:#c3d2e6;"></div>
+ </div>
+ <div class="card">
+  <h2 style="color:#55b8ff;margin-bottom:8px;">Countdown Timer</h2>
+  <div class="row">
+   <div><label for="timerMin">Minutes</label><input type="number" id="timerMin" step="1" min="0" value="5"></div>
+   <div><label for="timerSec">Seconds</label><input type="number" id="timerSec" step="1" min="0" max="59" value="0"></div>
+  </div>
+  <div id="timerDisplay" style="font-size:44px;font-weight:bold;text-align:center;color:#7cc4ff;font-variant-numeric:tabular-nums;margin-top:14px;">05:00</div>
+  <div style="text-align:center;">
+   <button id="timerStart" type="button">Start Timer</button>
+   <button id="timerReset" type="button" class="secondary">Reset Timer</button>
+  </div>
+  <div class="result" id="result" role="status" aria-live="polite"></div>
+ </div>
+ 
+ <section class="content-box">
+  <h2>How to Use the Stopwatch & Timer</h2>
+  <ul><li>Stopwatch: press Start, use Lap to record split times, Pause to stop, Reset to clear.</li><li>Timer: enter minutes and seconds, then press Start Timer.</li><li>When the countdown reaches zero it beeps, flashes red and vibrates on supported phones.</li></ul>
+  <p style="margin-top:12px;">This tool is free, needs no account, and runs in your browser, so your information stays on your device.</p>
+ </section>
+ <section class="content-box">
+  <h2>Frequently Asked Questions</h2>
+  <p><strong>Can I record lap times?</strong><br>Yes. While the stopwatch is running, press Lap to save each split time with the total time. Laps are listed newest first.</p><p><strong>Does the timer make a sound?</strong><br>Yes. When the countdown finishes it beeps three times, turns red, and vibrates on phones that support vibration. Keep the tab open for the alarm.</p><p><strong>Is the Stopwatch &amp; Timer free?</strong><br>Yes. It is completely free and needs no sign-up or download.</p>
+ </section>
+ <section class="content-box related">
+  <h2>More Free Tools</h2>
+  <a href="age-calculator.html">Age Calculator</a><a href="unit-converter.html">Unit Converter</a><a href="helply.html">Helply - Everyday Tools</a>
+  <a href="index.html">All RAVILOOP Tools</a>
+ </section>
+</main>
+<footer>
+ <p>© 2026 RAVILOOP. All rights reserved.</p>
+ <p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms</a></p>
+</footer>
+<script>
+ function pad(n){return String(n).padStart(2,'0');}
+ // Stopwatch
+ const swDisplay=document.getElementById('swDisplay'),lapsBox=document.getElementById('laps');
+ let swStartTime=0,swElapsed=0,swTimer=null,lapCount=0,lastLap=0;
+ function swFormat(ms){
+   const totalSec=Math.floor(ms/1000),m=Math.floor(totalSec/60),s=totalSec%60,cs=Math.floor((ms%1000)/10);
+   return pad(m)+':'+pad(s)+'.'+pad(cs);
+ }
+ function swTick(){swDisplay.textContent=swFormat(swElapsed+(Date.now()-swStartTime));}
+ document.getElementById('swStart').addEventListener('click',function(){
+   if(swTimer){
+     clearInterval(swTimer);swTimer=null;swElapsed+=Date.now()-swStartTime;this.textContent='Resume';
+   }else{
+     swStartTime=Date.now();swTimer=setInterval(swTick,31);this.textContent='Pause';
+   }
+ });
+ document.getElementById('swLap').addEventListener('click',function(){
+   const now=swTimer?swElapsed+(Date.now()-swStartTime):swElapsed;
+   if(now<=0)return;
+   lapCount++;
+   const lapTime=now-lastLap;lastLap=now;
+   const p=document.createElement('p');
+   p.textContent='Lap '+lapCount+': '+swFormat(lapTime)+'  (total '+swFormat(now)+')';
+   lapsBox.prepend(p);
+ });
+ document.getElementById('swReset').addEventListener('click',function(){
+   clearInterval(swTimer);swTimer=null;swElapsed=0;lapCount=0;lastLap=0;
+   swDisplay.textContent='00:00.00';lapsBox.innerHTML='';
+   document.getElementById('swStart').textContent='Start';
+ });
+ // Countdown timer
+ const timerDisplay=document.getElementById('timerDisplay'),res=document.getElementById('result');
+ let timerInterval=null,timerEnd=0,timerRemaining=0;
+ function timerFormat(sec){return pad(Math.floor(sec/60))+':'+pad(sec%60);}
+ function beep(){
+   try{
+     const ctx=new (window.AudioContext||window.webkitAudioContext)();
+     for(let i=0;i<3;i++){
+       const osc=ctx.createOscillator(),gain=ctx.createGain();
+       osc.connect(gain);gain.connect(ctx.destination);
+       osc.frequency.value=880;
+       const start=ctx.currentTime+i*0.35;
+       gain.gain.setValueAtTime(0.25,start);
+       gain.gain.exponentialRampToValueAtTime(0.001,start+0.3);
+       osc.start(start);osc.stop(start+0.3);
+     }
+   }catch(e){}
+ }
+ function timerDone(){
+   clearInterval(timerInterval);timerInterval=null;timerRemaining=0;
+   timerDisplay.textContent='00:00';
+   timerDisplay.style.color='#ff9a9a';
+   res.className='result show';
+   res.innerHTML='<div class="big">Time is up!</div><p>Your countdown timer has finished.</p>';
+   beep();
+   if(navigator.vibrate)navigator.vibrate([200,100,200]);
+   document.getElementById('timerStart').textContent='Start Timer';
+ }
+ document.getElementById('timerStart').addEventListener('click',function(){
+   if(timerInterval){
+     clearInterval(timerInterval);timerInterval=null;
+     timerRemaining=Math.max(0,Math.round((timerEnd-Date.now())/1000));
+     this.textContent='Resume Timer';
+     return;
+   }
+   if(timerRemaining<=0){
+     const mins=parseInt(document.getElementById('timerMin').value,10)||0;
+     const secs=parseInt(document.getElementById('timerSec').value,10)||0;
+     timerRemaining=mins*60+secs;
+   }
+   if(timerRemaining<=0){
+     res.className='result show';
+     res.innerHTML='<p class="error">Please set a time above zero.</p>';
+     return;
+   }
+   res.className='result';res.innerHTML='';
+   timerDisplay.style.color='#7cc4ff';
+   timerEnd=Date.now()+timerRemaining*1000;
+   timerDisplay.textContent=timerFormat(timerRemaining);
+   this.textContent='Pause Timer';
+   timerInterval=setInterval(function(){
+     const left=Math.round((timerEnd-Date.now())/1000);
+     if(left<=0){timerDone();return;}
+     timerDisplay.textContent=timerFormat(left);
+   },250);
+ });
+ document.getElementById('timerReset').addEventListener('click',function(){
+   clearInterval(timerInterval);timerInterval=null;timerRemaining=0;
+   const mins=parseInt(document.getElementById('timerMin').value,10)||0;
+   const secs=parseInt(document.getElementById('timerSec').value,10)||0;
+   timerDisplay.textContent=timerFormat(mins*60+secs);
+   timerDisplay.style.color='#7cc4ff';
+   res.className='result';res.innerHTML='';
+   document.getElementById('timerStart').textContent='Start Timer';
+ });
+ </script>
+</body>
+</html>
