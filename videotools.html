@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VideoTools – Free Online Video Compressor, Trimmer &amp; Converter</title>
+<meta name="description" content="VideoTools: free online video tools for your own videos. Compress video, trim clips, extract thumbnails and frames, convert video to audio, change speed and remove audio. No sign-up, files never leave your device.">
+<meta name="keywords" content="video compressor online free, video trimmer online, thumbnail extractor, video to audio converter, video speed changer, remove audio from video, free video tools">
+<meta name="author" content="VideoTools by RAVILOOP">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://esakhab.github.io/raviloop/videotools.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23a855f7'/%3E%3Cstop offset='1' stop-color='%23ef4444'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M26 20l20 12-20 12z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:title" content="VideoTools – Free Online Video Compressor, Trimmer &amp; Converter">
+<meta property="og:description" content="Compress, trim, extract frames, convert to audio, change speed and mute your own videos — free, no sign-up, right in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://esakhab.github.io/raviloop/videotools.html">
+<meta property="og:site_name" content="VideoTools">
+<meta property="og:image" content="https://esakhab.github.io/raviloop/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VideoTools – Free Online Video Compressor, Trimmer &amp; Converter">
+<meta name="twitter:description" content="Free video tools for your own videos: compressor, trimmer, frame extractor, video to audio, speed changer and mute. No upload, no sign-up.">
+<meta name="theme-color" content="#12081f">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DXG33MPZF6"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DXG33MPZF6');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "VideoTools – Free Online Video Tools",
+  "url": "https://esakhab.github.io/raviloop/videotools.html",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Any",
+  "description": "Free browser video tools for your own videos: video compressor, trimmer, thumbnail and frame extractor, video to audio converter, speed changer and mute/remove audio. Files are processed on your device and never uploaded.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Are my videos uploaded to a server?", "acceptedAnswer": { "@type": "Answer", "text": "No. VideoTools runs completely in your browser. Your video file never leaves your phone or computer." } },
+    { "@type": "Question", "name": "What format is the downloaded video?", "acceptedAnswer": { "@type": "Answer", "text": "Most browsers export WebM video, which plays in Chrome, Android and most modern players. Where your browser supports MP4 recording, VideoTools uses MP4 automatically." } },
+    { "@type": "Question", "name": "Why does exporting take as long as the video?", "acceptedAnswer": { "@type": "Answer", "text": "The browser re-records your video in real time, so a 2 minute video takes about 2 minutes to export. Shorter clips finish faster, and the speed changer exports quicker at higher speeds." } },
+    { "@type": "Question", "name": "Is VideoTools free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, every tool is free with no sign-up and no watermark added to your own videos." } }
+  ]
+}
+</script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; background: #12081f; color: #f5f0ff; line-height: 1.6; }
+header { background: #1c0f33; border-bottom: 1px solid #3b2166; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.logo { font-size: 26px; font-weight: bold; letter-spacing: 1px; background: linear-gradient(90deg,#c084fc,#f87171); -webkit-background-clip: text; background-clip: text; color: transparent; }
+header .by { color: #b9a8d9; font-size: 14px; }
+header .by a { color: #f0abfc; text-decoration: none; }
+.container { max-width: 980px; margin: auto; padding: 24px 16px 50px; }
+.hero { text-align: center; margin: 14px 0 22px; }
+.hero h1 { font-size: clamp(28px, 6vw, 42px); margin-bottom: 8px; }
+.hero h1 span { background: linear-gradient(90deg,#c084fc,#f87171); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero p { color: #cbbde8; max-width: 680px; margin: auto; }
+.drop { border: 2px dashed #7c3aed; border-radius: 16px; padding: 34px 18px; text-align: center; background: #1a0e30; cursor: pointer; margin-bottom: 18px; }
+.drop.over { border-color: #f87171; background: #2a1145; }
+.drop .big { font-size: 44px; }
+.drop p { color: #cbbde8; }
+.btn { background: linear-gradient(90deg,#9333ea,#dc2626); color: #fff; border: none; border-radius: 10px; padding: 12px 22px; font-size: 16px; font-weight: bold; cursor: pointer; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn.ghost { background: #2a1a4d; border: 1px solid #5b3a99; }
+.panel { background: #1c0f33; border: 1px solid #3b2166; border-radius: 16px; padding: 18px; margin-bottom: 18px; display: none; }
+video#preview { width: 100%; max-height: 480px; background: #000; border-radius: 12px; }
+.info { color: #cbbde8; margin: 10px 0 4px; font-size: 15px; }
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
+.tabs button { background: #241243; color: #d8c9f5; border: 1px solid #4c2a85; border-radius: 999px; padding: 9px 16px; cursor: pointer; font-size: 15px; }
+.tabs button.active { background: linear-gradient(90deg,#9333ea,#dc2626); color: #fff; border-color: transparent; font-weight: bold; }
+.tool { display: none; background: #170b2b; border: 1px solid #33205c; border-radius: 14px; padding: 18px; }
+.tool.active { display: block; }
+.tool h2 { font-size: 21px; margin-bottom: 6px; }
+.tool p { color: #cbbde8; margin-bottom: 12px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+select, input[type=number] { background: #241243; color: #fff; border: 1px solid #5b3a99; border-radius: 8px; padding: 10px; font-size: 15px; }
+input[type=range] { flex: 1 1 160px; accent-color: #c084fc; }
+label { color: #d8c9f5; }
+.progressWrap { display: none; margin: 14px 0; }
+.bar { height: 14px; background: #2a1a4d; border-radius: 999px; overflow: hidden; }
+.bar > div { height: 100%; width: 0%; background: linear-gradient(90deg,#a855f7,#ef4444); transition: width .3s; }
+#status { color: #f0abfc; margin-top: 8px; min-height: 24px; }
+.result { display: none; margin-top: 14px; background: #1f3d1f; border: 1px solid #3f7d3f; border-radius: 12px; padding: 14px; }
+.result a { color: #bbf7bb; font-weight: bold; font-size: 17px; }
+.frames { display: grid; grid-template-columns: repeat(auto-fill,minmax(150px,1fr)); gap: 10px; margin-top: 12px; }
+.frames figure { background: #241243; border-radius: 10px; padding: 6px; text-align: center; }
+.frames img { width: 100%; border-radius: 6px; display: block; }
+.frames a { color: #f0abfc; font-size: 13px; }
+section.text { margin-top: 30px; }
+section.text h2 { margin-bottom: 10px; }
+section.text h3 { margin: 14px 0 4px; color: #e9d5ff; }
+section.text p, section.text li { color: #cbbde8; }
+section.text ul, section.text ol { margin-left: 22px; }
+footer { text-align: center; color: #9b87c4; padding: 24px 16px; border-top: 1px solid #3b2166; }
+footer a { color: #f0abfc; text-decoration: none; }
+.note { background: #2a1145; border: 1px solid #5b3a99; border-radius: 12px; padding: 12px 16px; color: #e9d5ff; margin-bottom: 18px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🎬 VideoTools</div>
+  <div class="by">free video tools · by <a href="https://esakhab.github.io/raviloop/">RAVILOOP</a></div>
+</header>
+<div class="container">
+  <div class="hero">
+    <h1>Free <span>Video Tools</span> for Your Own Videos</h1>
+    <p>Compress, trim, extract thumbnails, convert to audio, change speed and remove audio — right in your browser. No sign-up, no watermark, and your file is <b>never uploaded</b>.</p>
+  </div>
+
+  <div class="note">🔒 <b>Private by design:</b> processing happens on your device. Exporting re-records the video in real time, so a long video takes about as long as its length — short clips are quickest.</div>
+
+  <div class="drop" id="drop">
+    <div class="big">🎥</div>
+    <p><b>Tap to choose your video</b> or drag &amp; drop it here</p>
+    <p>MP4, WebM, MOV and other formats your browser can play</p>
+  </div>
+  <input type="file" id="fileInput" accept="video/*" hidden>
+
+  <div class="panel" id="panel">
+    <video id="preview" controls playsinline></video>
+    <p class="info" id="info"></p>
+
+    <div class="tabs" id="tabs">
+      <button data-tool="compress" class="active">🗜️ Compressor</button>
+      <button data-tool="trim">✂️ Trimmer</button>
+      <button data-tool="frames">🖼️ Thumbnail / Frames</button>
+      <button data-tool="audio">🎵 Video to Audio</button>
+      <button data-tool="speed">⏩ Speed Changer</button>
+      <button data-tool="mute">🔇 Remove Audio</button>
+    </div>
+
+    <div class="tool active" id="tool-compress">
+      <h2>Video Compressor</h2>
+      <p>Make your video file smaller for sharing. Lower resolution and quality = smaller file.</p>
+      <div class="row">
+        <label>Resolution
+          <select id="compRes">
+            <option value="1080">1080p (Full HD)</option>
+            <option value="720" selected>720p (HD)</option>
+            <option value="480">480p</option>
+            <option value="360">360p (smallest)</option>
+          </select>
+        </label>
+        <label>Quality
+          <select id="compQuality">
+            <option value="4000000">High</option>
+            <option value="2000000" selected>Medium</option>
+            <option value="900000">Low (smaller file)</option>
+          </select>
+        </label>
+        <button class="btn" id="compBtn">Compress &amp; Download</button>
+      </div>
+    </div>
+
+    <div class="tool" id="tool-trim">
+      <h2>Video Trimmer</h2>
+      <p>Choose the start and end of the part you want to keep, preview it, then export that clip.</p>
+      <div class="row">
+        <label>Start (sec) <input type="number" id="trimStartNum" min="0" step="0.1" value="0"></label>
+        <input type="range" id="trimStart" min="0" max="100" step="0.1" value="0">
+      </div>
+      <div class="row">
+        <label>End (sec) <input type="number" id="trimEndNum" min="0" step="0.1" value="0"></label>
+        <input type="range" id="trimEnd" min="0" max="100" step="0.1" value="100">
+      </div>
+      <div class="row">
+        <button class="btn ghost" id="trimPreviewBtn">▶ Preview Clip</button>
+        <button class="btn" id="trimBtn">Export Clip</button>
+      </div>
+    </div>
+
+    <div class="tool" id="tool-frames">
+      <h2>Thumbnail / Frame Extractor</h2>
+      <p>Pause the video at the perfect moment and save that frame as a picture, or grab a grid of frames from the whole video.</p>
+      <div class="row">
+        <button class="btn" id="frameBtn">📸 Capture Current Frame (JPG)</button>
+        <button class="btn ghost" id="framePngBtn">Capture PNG</button>
+        <button class="btn ghost" id="gridBtn">Grab 8 Frames</button>
+      </div>
+      <div class="frames" id="frames"></div>
+    </div>
+
+    <div class="tool" id="tool-audio">
+      <h2>Video to Audio</h2>
+      <p>Extract the sound from your video as a WAV audio file (honest format, no fake MP3).</p>
+      <div class="row">
+        <button class="btn" id="audioBtn">Extract Audio (WAV)</button>
+      </div>
+    </div>
+
+    <div class="tool" id="tool-speed">
+      <h2>Speed Changer</h2>
+      <p>Make your video faster or slower and download the result.</p>
+      <div class="row">
+        <label>Speed
+          <select id="speedSel">
+            <option value="0.5">0.5x (slow motion)</option>
+            <option value="1.5" selected>1.5x (faster)</option>
+            <option value="2">2x (double speed)</option>
+          </select>
+        </label>
+        <button class="btn" id="speedBtn">Change Speed &amp; Download</button>
+      </div>
+    </div>
+
+    <div class="tool" id="tool-mute">
+      <h2>Mute / Remove Audio</h2>
+      <p>Export a silent copy of your video with the sound track completely removed.</p>
+      <div class="row">
+        <button class="btn" id="muteBtn">Remove Audio &amp; Download</button>
+      </div>
+    </div>
+
+    <div class="progressWrap" id="progressWrap">
+      <div class="bar"><div id="progressBar"></div></div>
+      <p id="status"></p>
+    </div>
+    <div class="result" id="result"></div>
+  </div>
+
+  <section class="text">
+    <h2>How to Use VideoTools</h2>
+    <ol>
+      <li>Tap the upload box and choose a video from your phone or computer.</li>
+      <li>Pick a tool tab: Compressor, Trimmer, Thumbnail / Frames, Video to Audio, Speed Changer or Remove Audio.</li>
+      <li>Choose your settings and tap the export button. Keep this tab open while it works.</li>
+      <li>When it finishes, tap the download link to save your new file.</li>
+    </ol>
+    <h2>Frequently Asked Questions</h2>
+    <h3>Are my videos uploaded to a server?</h3>
+    <p>No. Everything runs in your browser on your own device, so your videos stay private.</p>
+    <h3>What format is the downloaded video?</h3>
+    <p>Most browsers export WebM, which plays in Chrome, on Android and in most modern players. If your browser supports MP4 recording, VideoTools uses MP4 automatically. Audio is exported as WAV and frames as JPG or PNG.</p>
+    <h3>Why does exporting take as long as the video?</h3>
+    <p>Your browser re-records the video in real time. A 30 second clip takes about 30 seconds; trimming first makes exports much faster.</p>
+    <h3>Is it really free?</h3>
+    <p>Yes — free, no sign-up, and no watermark is added to your own videos.</p>
+  </section>
+</div>
+<footer>
+  🎬 VideoTools — free video tools by <a href="https://esakhab.github.io/raviloop/">RAVILOOP</a> · <a href="https://esakhab.github.io/raviloop/helply.html">Helply</a>
+</footer>
+
+<script>
+"use strict";
+var $ = function(id){ return document.getElementById(id); };
+var video = $("preview"), fileInput = $("fileInput"), drop = $("drop");
+var currentFile = null, objectUrl = null, exporting = false;
+var audioCtx = null, audioSource = null, audioDest = null, silentGain = null;
+
+function fmtSize(b){
+  if (b < 1024) return b + " B";
+  if (b < 1048576) return (b/1024).toFixed(1) + " KB";
+  return (b/1048576).toFixed(2) + " MB";
+}
+function fmtTime(s){
+  if (!isFinite(s)) return "?";
+  var m = Math.floor(s/60), sec = Math.round(s%60);
+  return m + ":" + (sec < 10 ? "0" : "") + sec;
+}
+function baseName(){
+  return currentFile ? currentFile.name.replace(/\.[^.]+$/, "") : "video";
+}
+function setStatus(msg){ $("status").textContent = msg; }
+function showProgress(pct, msg){
+  $("progressWrap").style.display = "block";
+  $("progressBar").style.width = Math.max(0, Math.min(100, pct)) + "%";
+  if (msg) setStatus(msg);
+}
+function hideProgress(){ $("progressWrap").style.display = "none"; }
+function showResult(blob, filename, label){
+  var url = URL.createObjectURL(blob);
+  var r = $("result");
+  r.style.display = "block";
+  r.innerHTML = "";
+  var a = document.createElement("a");
+  a.href = url; a.download = filename;
+  a.textContent = "⬇ Download " + filename + " (" + fmtSize(blob.size) + ")";
+  r.appendChild(a);
+  if (label){
+    var p = document.createElement("p");
+    p.textContent = label;
+    p.style.color = "#d9f2d9";
+    r.appendChild(p);
+  }
+  r.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+drop.addEventListener("click", function(){ fileInput.click(); });
+["dragover","dragenter"].forEach(function(ev){
+  drop.addEventListener(ev, function(e){ e.preventDefault(); drop.classList.add("over"); });
+});
+["dragleave","drop"].forEach(function(ev){
+  drop.addEventListener(ev, function(e){ e.preventDefault(); drop.classList.remove("over"); });
+});
+drop.addEventListener("drop", function(e){
+  var f = e.dataTransfer.files && e.dataTransfer.files[0];
+  if (f) loadFile(f);
+});
+fileInput.addEventListener("change", function(){
+  if (fileInput.files[0]) loadFile(fileInput.files[0]);
+});
+
+function loadFile(f){
+  if (!/^video\//.test(f.type) && !/\.(mp4|webm|mov|m4v|mkv|avi)$/i.test(f.name)){
+    alert("Please choose a video file.");
+    return;
+  }
+  currentFile = f;
+  if (objectUrl) URL.revokeObjectURL(objectUrl);
+  objectUrl = URL.createObjectURL(f);
+  video.src = objectUrl;
+  $("panel").style.display = "block";
+  $("result").style.display = "none";
+  $("frames").innerHTML = "";
+  video.onloadedmetadata = function(){
+    var d = video.duration;
+    $("info").textContent = "📁 " + f.name + " · " + fmtSize(f.size) + " · " +
+      video.videoWidth + "×" + video.videoHeight + " · " + fmtTime(d);
+    ["trimStart","trimEnd"].forEach(function(id){
+      $(id).max = isFinite(d) ? d : 100;
+    });
+    $("trimStart").value = 0; $("trimStartNum").value = 0;
+    $("trimEnd").value = isFinite(d) ? d : 100;
+    $("trimEndNum").value = isFinite(d) ? d.toFixed(1) : 0;
+    $("panel").scrollIntoView({ behavior: "smooth" });
+  };
+  video.onerror = function(){
+    alert("Your browser could not open this video format. Try an MP4 or WebM file.");
+  };
+}
+
+$("tabs").addEventListener("click", function(e){
+  var btn = e.target.closest("button[data-tool]");
+  if (!btn) return;
+  document.querySelectorAll("#tabs button").forEach(function(b){ b.classList.remove("active"); });
+  btn.classList.add("active");
+  document.querySelectorAll(".tool").forEach(function(t){ t.classList.remove("active"); });
+  $("tool-" + btn.dataset.tool).classList.add("active");
+});
+
+function syncTrim(which){
+  var s = parseFloat($("trimStart").value), e = parseFloat($("trimEnd").value);
+  if (which === "startNum") s = parseFloat($("trimStartNum").value) || 0;
+  if (which === "endNum") e = parseFloat($("trimEndNum").value) || 0;
+  if (e <= s) e = s + 0.1;
+  $("trimStart").value = s; $("trimStartNum").value = s.toFixed(1);
+  $("trimEnd").value = e; $("trimEndNum").value = e.toFixed(1);
+}
+$("trimStart").addEventListener("input", function(){ syncTrim("start"); });
+$("trimEnd").addEventListener("input", function(){ syncTrim("end"); });
+$("trimStartNum").addEventListener("change", function(){ syncTrim("startNum"); });
+$("trimEndNum").addEventListener("change", function(){ syncTrim("endNum"); });
+$("trimPreviewBtn").addEventListener("click", function(){
+  var s = parseFloat($("trimStart").value), e = parseFloat($("trimEnd").value);
+  video.currentTime = s;
+  video.play();
+  var check = setInterval(function(){
+    if (video.currentTime >= e || video.paused){ video.pause(); clearInterval(check); }
+  }, 150);
+});
+
+function pickMime(){
+  if (typeof MediaRecorder === "undefined") return null;
+  var candidates = [
+    "video/mp4;codecs=avc1,mp4a.40.2", "video/mp4",
+    "video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm"
+  ];
+  for (var i = 0; i < candidates.length; i++){
+    if (MediaRecorder.isTypeSupported(candidates[i])) return candidates[i];
+  }
+  return "";
+}
+function ensureAudioGraph(){
+  if (audioCtx) return true;
+  try {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return false;
+    audioCtx = new AC();
+    audioSource = audioCtx.createMediaElementSource(video);
+    audioDest = audioCtx.createMediaStreamDestination();
+    silentGain = audioCtx.createGain();
+    silentGain.gain.value = 1;
+    audioSource.connect(audioDest);
+    audioSource.connect(silentGain);
+    silentGain.connect(audioCtx.destination);
+    return true;
+  } catch (err) { return false; }
+}
+
+/* Export engine: re-record via canvas + MediaRecorder in real time. */
+function exportVideo(opts){
+  return new Promise(function(resolve, reject){
+    if (!currentFile){ reject(new Error("Choose a video first.")); return; }
+    if (exporting){ reject(new Error("An export is already running.")); return; }
+    var mime = pickMime();
+    if (mime === null){
+      reject(new Error("Your browser does not support video recording (MediaRecorder). Try Chrome or Edge."));
+      return;
+    }
+    exporting = true;
+    var start = opts.start || 0;
+    var end = (opts.end != null && isFinite(opts.end)) ? opts.end : video.duration;
+    var speed = opts.speed || 1;
+    var vw = video.videoWidth, vh = video.videoHeight;
+    var targetH = opts.height ? Math.min(opts.height, vh) : vh;
+    var scale = targetH / vh;
+    var cw = Math.max(2, Math.round(vw * scale / 2) * 2);
+    var ch = Math.max(2, Math.round(vh * scale / 2) * 2);
+    var canvas = document.createElement("canvas");
+    canvas.width = cw; canvas.height = ch;
+    var ctx = canvas.getContext("2d");
+    var stream = canvas.captureStream(30);
+
+    var wantAudio = !opts.mute;
+    if (wantAudio && ensureAudioGraph()){
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      silentGain.gain.value = 0; /* silent speakers while recording */
+      audioDest.stream.getAudioTracks().forEach(function(t){ stream.addTrack(t); });
+    }
+
+    var recOpts = { videoBitsPerSecond: opts.bitrate || 2500000, audioBitsPerSecond: 128000 };
+    if (mime) recOpts.mimeType = mime;
+    var recorder;
+    try { recorder = new MediaRecorder(stream, recOpts); }
+    catch (err){ exporting = false; reject(err); return; }
+    var chunks = [];
+    recorder.ondataavailable = function(e){ if (e.data.size) chunks.push(e.data); };
+
+    var rafId = null, timer = null, finished = false;
+    function cleanup(){
+      if (rafId) cancelAnimationFrame(rafId);
+      if (timer) clearInterval(timer);
+      video.pause();
+      video.playbackRate = 1;
+      if (silentGain) silentGain.gain.value = 1;
+      exporting = false;
+    }
+    recorder.onstop = function(){
+      cleanup();
+      var type = (mime || "video/webm").split(";")[0];
+      resolve({ blob: new Blob(chunks, { type: type }), type: type });
+    };
+    recorder.onerror = function(e){ cleanup(); reject(e.error || new Error("Recording failed.")); };
+
+    function draw(){
+      ctx.drawImage(video, 0, 0, cw, ch);
+      rafId = requestAnimationFrame(draw);
+    }
+    function begin(){
+      video.playbackRate = speed;
+      try { video.preservesPitch = false; } catch (e) {}
+      var p = video.play();
+      if (p && p.catch) p.catch(function(){});
+      recorder.start(250);
+      draw();
+      timer = setInterval(function(){
+        var span = Math.max(0.1, end - start);
+        var pct = ((video.currentTime - start) / span) * 100;
+        showProgress(pct, "Exporting… " + Math.min(100, Math.round(pct)) + "% — keep this tab open.");
+        if ((video.currentTime >= end || video.ended) && !finished){
+          finished = true;
+          showProgress(100, "Finishing…");
+          setTimeout(function(){ if (recorder.state !== "inactive") recorder.stop(); }, 200);
+        }
+      }, 200);
+    }
+    showProgress(0, "Preparing export…");
+    if (Math.abs(video.currentTime - start) < 0.05 && video.readyState >= 2){
+      begin();
+    } else {
+      var onSeeked = function(){ video.removeEventListener("seeked", onSeeked); begin(); };
+      video.addEventListener("seeked", onSeeked);
+      video.currentTime = start;
+    }
+  });
+}
+function extFor(type){ return type.indexOf("mp4") >= 0 ? "mp4" : "webm"; }
+function runExport(opts, suffix, labelFn){
+  exportVideo(opts).then(function(out){
+    hideProgress();
+    var name = baseName() + "-" + suffix + "." + extFor(out.type);
+    var label = labelFn ? labelFn(out.blob) : "";
+    showResult(out.blob, name, label);
+  }).catch(function(err){
+    hideProgress();
+    alert(err.message || "Export failed in this browser.");
+  });
+}
+
+$("compBtn").addEventListener("click", function(){
+  var before = currentFile ? currentFile.size : 0;
+  runExport({
+    height: parseInt($("compRes").value, 10),
+    bitrate: parseInt($("compQuality").value, 10)
+  }, "compressed", function(blob){
+    return "Before: " + fmtSize(before) + " → After: " + fmtSize(blob.size);
+  });
+});
+$("trimBtn").addEventListener("click", function(){
+  runExport({
+    start: parseFloat($("trimStart").value),
+    end: parseFloat($("trimEnd").value)
+  }, "trimmed");
+});
+$("speedBtn").addEventListener("click", function(){
+  var s = parseFloat($("speedSel").value);
+  runExport({ speed: s }, "speed-" + s + "x");
+});
+$("muteBtn").addEventListener("click", function(){
+  runExport({ mute: true }, "muted");
+});
+
+/* Frame extractor */
+function captureFrame(type){
+  var canvas = document.createElement("canvas");
+  canvas.width = video.videoWidth; canvas.height = video.videoHeight;
+  canvas.getContext("2d").drawImage(video, 0, 0);
+  return new Promise(function(resolve){
+    canvas.toBlob(resolve, type, 0.92);
+  });
+}
+$("frameBtn").addEventListener("click", function(){
+  if (!currentFile) return alert("Choose a video first.");
+  captureFrame("image/jpeg").then(function(blob){
+    showResult(blob, baseName() + "-thumbnail.jpg", "Frame at " + fmtTime(video.currentTime));
+  });
+});
+$("framePngBtn").addEventListener("click", function(){
+  if (!currentFile) return alert("Choose a video first.");
+  captureFrame("image/png").then(function(blob){
+    showResult(blob, baseName() + "-frame.png", "Frame at " + fmtTime(video.currentTime));
+  });
+});
+$("gridBtn").addEventListener("click", function(){
+  if (!currentFile) return alert("Choose a video first.");
+  var wrap = $("frames");
+  wrap.innerHTML = "";
+  var d = video.duration, times = [], i;
+  for (i = 0; i < 8; i++) times.push(d * (i + 0.5) / 8);
+  var wasTime = video.currentTime;
+  video.pause();
+  var idx = 0;
+  showProgress(0, "Grabbing frames…");
+  function next(){
+    if (idx >= times.length){
+      hideProgress();
+      video.currentTime = wasTime;
+      return;
+    }
+    var t = times[idx];
+    var onSeeked = function(){
+      video.removeEventListener("seeked", onSeeked);
+      captureFrame("image/jpeg").then(function(blob){
+        var url = URL.createObjectURL(blob);
+        var fig = document.createElement("figure");
+        var img = document.createElement("img"); img.src = url;
+        var a = document.createElement("a");
+        a.href = url; a.download = baseName() + "-frame-" + (idx + 1) + ".jpg";
+        a.textContent = "⬇ " + fmtTime(t);
+        fig.appendChild(img); fig.appendChild(a);
+        wrap.appendChild(fig);
+        idx++;
+        showProgress(idx / times.length * 100, "Grabbing frames… " + idx + "/8");
+        next();
+      });
+    };
+    video.addEventListener("seeked", onSeeked);
+    video.currentTime = t;
+  }
+  next();
+});
+
+/* Video to audio: decode + WAV encode, honest format. */
+function bufferToWav(buffer){
+  var numCh = Math.min(2, buffer.numberOfChannels);
+  var sampleRate = buffer.sampleRate;
+  var length = buffer.length * numCh * 2 + 44;
+  var ab = new ArrayBuffer(length);
+  var view = new DataView(ab);
+  function writeStr(off, s){ for (var i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); }
+  writeStr(0, "RIFF"); view.setUint32(4, length - 8, true); writeStr(8, "WAVE");
+  writeStr(12, "fmt "); view.setUint32(16, 16, true); view.setUint16(20, 1, true);
+  view.setUint16(22, numCh, true); view.setUint32(24, sampleRate, true);
+  view.setUint32(28, sampleRate * numCh * 2, true); view.setUint16(32, numCh * 2, true);
+  view.setUint16(34, 16, true); writeStr(36, "data");
+  view.setUint32(40, length - 44, true);
+  var channels = [];
+  for (var c = 0; c < numCh; c++) channels.push(buffer.getChannelData(c));
+  var off = 44;
+  for (var i = 0; i < buffer.length; i++){
+    for (var ch = 0; ch < numCh; ch++){
+      var s = Math.max(-1, Math.min(1, channels[ch][i]));
+      view.setInt16(off, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
+      off += 2;
+    }
+  }
+  return new Blob([ab], { type: "audio/wav" });
+}
+$("audioBtn").addEventListener("click", function(){
+  if (!currentFile) return alert("Choose a video first.");
+  showProgress(10, "Reading audio track…");
+  currentFile.arrayBuffer().then(function(ab){
+    var AC = window.AudioContext || window.webkitAudioContext;
+    var ctx = new AC();
+    return ctx.decodeAudioData(ab);
+  }).then(function(buffer){
+    showProgress(80, "Creating WAV file…");
+    var blob = bufferToWav(buffer);
+    hideProgress();
+    showResult(blob, baseName() + "-audio.wav",
+      "Audio length " + fmtTime(buffer.duration) + " · WAV format");
+  }).catch(function(){
+    hideProgress();
+    alert("This browser could not decode the audio track of that file. Try an MP4 video in Chrome.");
+  });
+});
+</script>
+</body>
+</html>
