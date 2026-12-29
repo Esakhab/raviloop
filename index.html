@@ -103,7 +103,61 @@ header {
   gap: 18px;
 }
 
+.favorites {
+  max-width: 950px;
+  margin: auto;
+  padding: 10px 20px 0;
+  display: none;
+}
+
+.favorites h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.favorites .fav-hint {
+  text-align: center;
+  color: #b8c5d9;
+  font-size: 13px;
+  margin: 0 0 16px;
+}
+
+.fav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.fav-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #16263f;
+  border: 1px solid #f5b301;
+  border-radius: 999px;
+  padding: 8px 8px 8px 16px;
+}
+
+.fav-chip a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.fav-remove {
+  background: none;
+  border: none;
+  color: #f5b301;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 2px 6px;
+  line-height: 1;
+}
+
 .card {
+  position: relative;
   background: #111b30;
   border: 1px solid #263957;
   padding: 25px 12px;
@@ -118,6 +172,23 @@ header {
 .card:hover {
   border-color: #42a5ff;
   transform: translateY(-4px);
+}
+
+.fav-star {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: none;
+  border: none;
+  color: #5f7699;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.fav-star.active {
+  color: #f5b301;
 }
 
 .card:focus-visible {
@@ -226,9 +297,16 @@ footer a:focus-visible {
 
 </section>
 
+<section class="favorites" id="favoritesSection" aria-label="Pasandeeda Tools">
+  <h2>⭐ Pasandeeda Tools</h2>
+  <p class="fav-hint">Ye tools isi phone/browser mein save hain. Hatane ke liye star dobara dabao.</p>
+  <div class="fav-list" id="favList"></div>
+</section>
+
 <section class="tools">
 
   <h2>Explore Our Free Online Tools</h2>
+  <p style="text-align:center;color:#b8c5d9;font-size:13px;margin:-18px 0 24px;">Kisi tool ke star ☆ ko dabao, wo upar Pasandeeda Tools mein save ho jayega.</p>
 
   <div class="grid">
 
@@ -430,6 +508,90 @@ searchInput.addEventListener("input", function() {
     visibleCount === 0 ? "block" : "none";
 
 });
+
+// ⭐ Pasandeeda Tools (favorites saved in this browser only)
+(function() {
+  const KEY = "raviloop-favorites-v1";
+  const section = document.getElementById("favoritesSection");
+  const list = document.getElementById("favList");
+  const cardList = Array.from(cards);
+  const byHref = {};
+  cardList.forEach(function(card) { byHref[card.getAttribute("href")] = card; });
+
+  function load() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEY) || "[]");
+      return Array.isArray(saved) ? saved.filter(function(h) { return byHref[h]; }) : [];
+    } catch (e) { return []; }
+  }
+
+  let favorites = load();
+
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(favorites)); } catch (e) {}
+  }
+
+  function render() {
+    list.innerHTML = "";
+    favorites.forEach(function(href) {
+      const card = byHref[href];
+      const name = card.querySelector("h3").textContent.trim();
+      const emoji = card.querySelector(".emoji").textContent.trim();
+      const chip = document.createElement("span");
+      chip.className = "fav-chip";
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = emoji + " " + name;
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.className = "fav-remove";
+      remove.textContent = "✕";
+      remove.setAttribute("aria-label", name + " pasandeeda se hatao");
+      remove.addEventListener("click", function() { toggle(href); });
+      chip.appendChild(link);
+      chip.appendChild(remove);
+      list.appendChild(chip);
+    });
+    section.style.display = favorites.length ? "block" : "none";
+    cardList.forEach(function(card) {
+      const star = card.querySelector(".fav-star");
+      if (!star) return;
+      const active = favorites.includes(card.getAttribute("href"));
+      star.textContent = active ? "★" : "☆";
+      star.classList.toggle("active", active);
+      star.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function toggle(href) {
+    if (favorites.includes(href)) {
+      favorites = favorites.filter(function(h) { return h !== href; });
+    } else {
+      favorites.push(href);
+    }
+    save();
+    render();
+  }
+
+  cardList.forEach(function(card) {
+    const href = card.getAttribute("href");
+    const name = card.querySelector("h3").textContent.trim();
+    const star = document.createElement("button");
+    star.type = "button";
+    star.className = "fav-star";
+    star.textContent = "☆";
+    star.setAttribute("aria-label", name + " pasandeeda mein save karo");
+    star.setAttribute("aria-pressed", "false");
+    star.addEventListener("click", function(event) {
+      event.preventDefault();
+      event.stopPropagation();
+      toggle(href);
+    });
+    card.appendChild(star);
+  });
+
+  render();
+})();
 </script>
 
 </body>
