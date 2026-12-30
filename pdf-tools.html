@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 
 <title>Free PDF Merger Online - Combine PDF Files | RAVILOOP</title>
 <meta name="description" content="Merge PDF files online for free with RAVILOOP. Combine multiple PDF documents into one file quickly and easily in your browser.">
@@ -312,7 +313,7 @@ footer a {
   <a href="terms.html">Terms</a>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" integrity="sha384-weMABwrltA6jWR8DDe9Jp5blk+tZQh7ugpCsF3JwSA53WZM9/14PjS5LAJNHNjAI" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 <script>
 const filesInput = document.getElementById("files");
@@ -333,6 +334,14 @@ filesInput.addEventListener("change", function() {
     file.type !== "application/pdf" &&
     !file.name.toLowerCase().endsWith(".pdf")
   );
+
+  const tooBig = files.find(file => file.size > 30 * 1024 * 1024);
+
+  if (tooBig) {
+    status.textContent = "One PDF is larger than 30 MB. Please use PDFs up to 30 MB each so your phone does not get stuck.";
+    this.value = "";
+    return;
+  }
 
   if (invalidFile) {
     status.textContent = "Please select only PDF files.";

@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>VideoTools – Free Online Video Compressor, Trimmer &amp; Converter</title>
 <meta name="description" content="VideoTools: free online video tools for your own videos. Compress video, trim clips, extract thumbnails and frames, convert video to audio, change speed and remove audio. No sign-up, files never leave your device.">
 <meta name="keywords" content="video compressor online free, video trimmer online, thumbnail extractor, video to audio converter, video speed changer, remove audio from video, free video tools">
@@ -122,7 +123,7 @@ footer a { color: #f0abfc; text-decoration: none; }
     <p><b>Tap to choose your video</b> or drag &amp; drop it here</p>
     <p>MP4, WebM, MOV and other formats your browser can play</p>
   </div>
-  <input type="file" id="fileInput" accept="video/*" hidden>
+  <input type="file" id="fileInput" aria-label="Choose video file" accept="video/*" hidden>
 
   <div class="panel" id="panel">
     <video id="preview" controls playsinline></video>
@@ -142,7 +143,7 @@ footer a { color: #f0abfc; text-decoration: none; }
       <p>Make your video file smaller for sharing. Lower resolution and quality = smaller file.</p>
       <div class="row">
         <label>Resolution
-          <select id="compRes">
+          <select id="compRes" aria-label="Compression resolution">
             <option value="1080">1080p (Full HD)</option>
             <option value="720" selected>720p (HD)</option>
             <option value="480">480p</option>
@@ -150,7 +151,7 @@ footer a { color: #f0abfc; text-decoration: none; }
           </select>
         </label>
         <label>Quality
-          <select id="compQuality">
+          <select id="compQuality" aria-label="Compression quality">
             <option value="4000000">High</option>
             <option value="2000000" selected>Medium</option>
             <option value="900000">Low (smaller file)</option>
@@ -164,12 +165,12 @@ footer a { color: #f0abfc; text-decoration: none; }
       <h2>Video Trimmer</h2>
       <p>Choose the start and end of the part you want to keep, preview it, then export that clip.</p>
       <div class="row">
-        <label>Start (sec) <input type="number" id="trimStartNum" min="0" step="0.1" value="0"></label>
-        <input type="range" id="trimStart" min="0" max="100" step="0.1" value="0">
+        <label>Start (sec) <input type="number" id="trimStartNum" aria-label="Trim start (seconds)" min="0" step="0.1" value="0"></label>
+        <input type="range" id="trimStart" aria-label="Trim start" min="0" max="100" step="0.1" value="0">
       </div>
       <div class="row">
-        <label>End (sec) <input type="number" id="trimEndNum" min="0" step="0.1" value="0"></label>
-        <input type="range" id="trimEnd" min="0" max="100" step="0.1" value="100">
+        <label>End (sec) <input type="number" id="trimEndNum" aria-label="Trim end (seconds)" min="0" step="0.1" value="0"></label>
+        <input type="range" id="trimEnd" aria-label="Trim end" min="0" max="100" step="0.1" value="100">
       </div>
       <div class="row">
         <button class="btn ghost" id="trimPreviewBtn">▶ Preview Clip</button>
@@ -201,7 +202,7 @@ footer a { color: #f0abfc; text-decoration: none; }
       <p>Make your video faster or slower and download the result.</p>
       <div class="row">
         <label>Speed
-          <select id="speedSel">
+          <select id="speedSel" aria-label="Playback speed">
             <option value="0.5">0.5x (slow motion)</option>
             <option value="1.5" selected>1.5x (faster)</option>
             <option value="2">2x (double speed)</option>
@@ -310,6 +311,10 @@ fileInput.addEventListener("change", function(){
 });
 
 function loadFile(f){
+  if (f.size > 100 * 1024 * 1024){
+    alert("This video is larger than 100 MB. Please use a video up to 100 MB, or trim it first, so your phone does not get stuck.");
+    return;
+  }
   if (!/^video\//.test(f.type) && !/\.(mp4|webm|mov|m4v|mkv|avi)$/i.test(f.name)){
     alert("Please choose a video file.");
     return;

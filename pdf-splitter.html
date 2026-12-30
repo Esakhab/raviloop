@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 
 <title>Free PDF Splitter Online - Extract PDF Pages | RAVILOOP</title>
 <meta name="description" content="Split PDF files online for free with RAVILOOP. Extract specific page ranges from PDF documents and download selected pages as a new PDF quickly and easily.">
@@ -352,7 +353,7 @@ footer a {
   <a href="terms.html">Terms</a>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" integrity="sha384-weMABwrltA6jWR8DDe9Jp5blk+tZQh7ugpCsF3JwSA53WZM9/14PjS5LAJNHNjAI" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 <script>
 let selectedPDF = null;
@@ -398,6 +399,13 @@ pdfFile.addEventListener("change", async function() {
     !file.name.toLowerCase().endsWith(".pdf")
   ) {
     status.textContent = "Please select a valid PDF file.";
+    pdfFile.value = "";
+    updateButton();
+    return;
+  }
+
+  if (file.size > 30 * 1024 * 1024) {
+    status.textContent = "This PDF is larger than 30 MB. Please use a PDF up to 30 MB so your phone does not get stuck.";
     pdfFile.value = "";
     updateButton();
     return;

@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contact Us - RAVILOOP</title>
 <meta name="description" content="Contact RAVILOOP for questions, feedback and support.">
 <link rel="canonical" href="https://esakhab.github.io/raviloop/contact.html">
@@ -188,7 +189,7 @@ document.getElementById("contactForm").addEventListener("submit", function(event
   );
 
   window.location.href =
-    "mailto:esa42587@gmail.com?subject=" + subject + "&body=" + body;
+    "mailto:" + ["esa42587","gmail.com"].join("@") + "?subject=" + subject + "&body=" + body;
 });
 </script>
 

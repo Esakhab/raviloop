@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Free GPA Calculator Online - 4.0 Scale Grade Point Average | RAVILOOP</title>
 <meta name="description" content="Calculate your GPA free online with RAVILOOP. Add your courses, grades and credit hours on the 4.0 scale to see your grade point average and total credits.">
 <meta name="keywords" content="gpa calculator, grade point average calculator, calculate gpa, college gpa calculator, 4.0 gpa calculator">
@@ -156,9 +157,9 @@ code { color: #7cc4ff; }
    div.style.marginBottom='6px';
    let opts='';
    GRADES.forEach(function(g){opts+='<option value="'+g[1]+'">'+g[0]+' ('+g[1].toFixed(1)+')</option>';});
-   div.innerHTML='<div><label>Course (optional)</label><input type="text" class="course-name" placeholder="e.g. Maths"></div>'
-     +'<div><label>Grade</label><select class="course-grade">'+opts+'</select></div>'
-     +'<div><label>Credit hours</label><input type="number" class="course-credits" step="any" min="0" value="3"></div>';
+   div.innerHTML='<div><label>Course (optional)</label><input type="text" class="course-name" aria-label="Course name" placeholder="e.g. Maths"></div>'
+     +'<div><label>Grade</label><select class="course-grade" aria-label="Grade">'+opts+'</select></div>'
+     +'<div><label>Credit hours</label><input type="number" class="course-credits" aria-label="Credit hours" step="any" min="0" value="3"></div>';
    const remove=document.createElement('button');
    remove.type='button';remove.className='secondary';remove.textContent='Remove';
    remove.addEventListener('click',function(){div.remove();});
